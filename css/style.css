@@ -1,0 +1,17 @@
+
+.alert{margin: 6px;
+        --bs-alert-bg: #bcd0f4;
+}
+.btn{
+    --bs-btn-bg: #bcd0f4!important;
+    --bs-btn-border-color: none;
+}
+.btn1{
+    --bs-btn-color: #000!important;
+    -bs-btn-color: var(--bs-body-color);
+}
+a{
+    
+    color: rgba(var(--bs-dark-color-rgb), var(--bs-link-opacity, 1));
+    text-decoration: none;
+}
